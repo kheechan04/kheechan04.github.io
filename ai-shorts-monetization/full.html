@@ -121,7 +121,7 @@
 
   /* ---------- timeline ---------- */
   .timeline-outer{ overflow-x:auto; margin-block:28px; padding-bottom:10px; }
-  .timeline{ display:flex; gap:0; min-width:980px; position:relative; padding-top:14px; }
+  .timeline{ display:flex; gap:0; min-width:1180px; position:relative; padding-top:14px; }
   .timeline::before{ content:""; position:absolute; top:24px; left:0; right:0; height:2px; background:var(--border-strong); }
   .tl-item{ flex:1; position:relative; padding-inline:10px; }
   .tl-dot{ width:11px; height:11px; border-radius:50%; background:var(--surface); border:2px solid var(--accent); margin-inline:auto; position:relative; z-index:1; }
@@ -209,8 +209,9 @@
         <a href="#track-ops"><span class="n">10</span> 채널 운영 — 업로드·카드뉴스·프로필</a>
         <a href="#track-launch"><span class="n">11</span> 공개 — 지표로 방향 바꾸기</a>
         <a href="#track-ep2"><span class="n">12</span> 새 방식 두 번째 에피소드</a>
-        <a href="#closing"><span class="n">13</span> 정리 · 남은 것</a>
-        <a href="#sources"><span class="n">14</span> 팀원 기여 · 자료</a>
+        <a href="#track-shorts"><span class="n">13</span> 단편 한 주 — 가설 확인</a>
+        <a href="#closing"><span class="n">14</span> 정리 · 남은 것</a>
+        <a href="#sources"><span class="n">15</span> 팀원 기여 · 자료</a>
       </div>
     </details>
   </div>
@@ -227,15 +228,16 @@
       한국어로 쓰는 대본 파일 하나로 나레이션·말풍선·효과음·편집이 끝나는 자동화를 만들었고,
       AI 경험이 적은 팀원 3명이 각자 다른 AI를 써도 같은 틀로 일하게 했다.
       11월 13일 첫 화를 공개해 첫 에피소드를 마쳤고, 지표와 반응을 근거로 진행 방식을 바꿔 두 번째 에피소드를 만들었다.
+      그 지표에서 연재의 약점이 보여, 한 편으로 끝나는 단편 6편을 만들고 한 주 동안 단편만 올려 확인하고 있다.
       이 문서엔 무엇을 만들었는지보다 <b>무엇이 문제였고 어떻게 원인을 찾아 규칙으로 바꿨는지</b>를 더 많이 남겼다.
     </p>
 
     <div class="stat-row">
-      <div class="stat"><div class="v">3,342</div><div class="l">새 계정 첫 화 1-1화 조회수 (11/18, 공개 3시간에 2,355)</div></div>
+      <div class="stat"><div class="v">약 4.5만</div><div class="l">새 방식 첫 화 시험-1 조회수 (11/29) — 에피소드 1 최고 3,720의 10배 이상</div></div>
       <div class="stat"><div class="v">163 → 63</div><div class="l">한 편 생성 크레딧 (1-1화 → 에피소드 2 편당 평균, 다시 뽑기 포함)</div></div>
-      <div class="stat"><div class="v">6편</div><div class="l">완성한 편 수 (에피소드 1 공개 3편 + 에피소드 2 제작 3편)</div></div>
-      <div class="stat"><div class="v">244 / 284</div><div class="l">작업 저장소 커밋 중 직접 작성 (11/22)</div></div>
-      <div class="stat"><div class="v">0 크레딧</div><div class="l">코드로 만든 화면 — 단톡방·성적표·되감기·카드뉴스·효과음</div></div>
+      <div class="stat"><div class="v">12편</div><div class="l">완성한 편 수 (에피소드 1·2 각 3편 + 단편 6편, 12/6까지 9편 공개)</div></div>
+      <div class="stat"><div class="v">325 / 372</div><div class="l">작업 저장소 커밋 중 직접 작성 (12/6)</div></div>
+      <div class="stat"><div class="v">0 크레딧</div><div class="l">코드로 만든 화면 — 단톡방·휴대폰 알림·게임 화면·성적표·되감기·카드뉴스·효과음</div></div>
     </div>
 
     <div class="legend">
@@ -280,7 +282,7 @@
       <div class="glance-item">
         <span class="chip chip-infra glance-tag">팀</span>
         <b>각자 다른 AI, 같은 틀</b>
-        <span class="d">규칙 파일 3종 · 커밋 검사 · 노션 행동 강령 · 숙달 체크리스트, 매주 회의 안건 → <a href="#track-team">9장</a></span>
+        <span class="d">규칙 파일 · 커밋 검사 · 노션 행동 강령 · 숙달 체크리스트, 매주 회의 안건 → <a href="#track-team">9장</a></span>
       </div>
       <div class="glance-item">
         <span class="chip chip-infra glance-tag">운영</span>
@@ -296,6 +298,11 @@
         <span class="chip chip-new glance-tag">두 번째 에피소드</span>
         <b>새 방식 3편, 편당 평균 63크레딧</b>
         <span class="d">되풀이되던 생성 문제의 원인을 찾아 막고, 처음 보는 사람 기준으로 타이밍을 다듬음 → <a href="#track-ep2">12장</a></span>
+      </div>
+      <div class="glance-item">
+        <span class="chip chip-fix glance-tag">가설 확인</span>
+        <b>단편 6편, 한 주 동안 단편만</b>
+        <span class="d">연재 2·3화가 약한 이유를 확인하려고 단편 형식·1.25배·위험 컷 점검표·휴대폰 화면 도구를 만들어 한 주에 여섯 편 → <a href="#track-shorts">13장</a></span>
       </div>
     </div>
   </section>
@@ -313,6 +320,9 @@
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">11-13</div><div class="tl-label">첫 화 공개<br>3시간 2,355회</div></div>
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">11-18~19</div><div class="tl-label">지표 분석<br>새 방식 검증·채택</div></div>
         <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">11-20~21</div><div class="tl-label">에피소드 2 완성<br>3편 189크레딧</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">11-23</div><div class="tl-label">시험-1 공개<br>하루 만에 약 4만</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">11-26~30</div><div class="tl-label">단편 6편 완성<br>단편만 1.25배</div></div>
+        <div class="tl-item"><div class="tl-dot"></div><div class="tl-date">11-30~12-04</div><div class="tl-label">단편 한 주 공개<br>시험 기간 구독 멈춤</div></div>
       </div>
     </div>
     <p class="muted">구성: 이미지 Gemini(한도가 차면 GPT) · 컷 영상 Kling 3.0(Higgsfield, MCP로 Claude Code에 연결) ·
@@ -629,7 +639,7 @@
 
     <h3 class="sub"><span class="idx">9.2</span>각자 다른 AI, 같은 틀</h3>
     <ul>
-      <li>압축 파일로 주고받던 걸 비공개 깃허브 저장소로 바꾸고, 같은 내용의 규칙 파일 3종(CLAUDE.md · AGENTS.md · GEMINI.md)을 둬서 사진 이름·폴더·대본 형식을 각자의 AI가 지키게 했다.</li>
+      <li>압축 파일로 주고받던 걸 비공개 깃허브 저장소로 바꾸고, 같은 내용의 규칙 파일 3종(CLAUDE.md · AGENTS.md · GEMINI.md, 12/3에 쓰지 않는 GEMINI.md를 지워 2종)을 둬서 사진 이름·폴더·대본 형식을 각자의 AI가 지키게 했다.</li>
       <li>커밋 검사(git hook)로 공용 도구 수정과 남이 만든 결과물 덮어쓰기를 막고, AI도 그런 요청에는 경고 문구로 먼저 확인하게 했다.</li>
       <li>Gemini CLI를 직접 설치하다 개인 계정 로그인이 막힌 걸 발견해 Antigravity CLI로 안내를 바꿨고, Codex로 직접 시험해 규칙 파일이 32KB에서 잘리는 문제를 설정으로 해결했다.</li>
       <li>새로 클론한 폴더에서 팀원 작업 순서를 그대로 해 보며 막히는 지점(빈 양식 오류, 공동 파일 커밋 차단)을 미리 고쳤다.</li>
@@ -863,7 +873,64 @@
     </p>
   </section>
 
-  <!-- ================= 13 정리 ================= -->
+  <!-- ================= 13 단편 ================= -->
+  <section class="track" id="track-shorts">
+    <div class="track-head">
+      <span class="eyebrow chip chip-new" style="display:inline-flex">가설 확인</span>
+      <h2>단편 한 주 — 어느 편을 먼저 봐도 이해되게</h2>
+      <p class="desc">
+        12.4의 가설(연재의 2·3화는 앞 내용을 모르는 사람에게 약하다)을 확인하려고, 팀원이 쓴 단편 대본 6편(근호 3편, 성열 3편)을
+        영상 담당으로 만들었다. 한 주에 여섯 편을 만들면서 되풀이되는 일은 다시 도구와 규칙으로 옮겼다.
+      </p>
+      <div class="track-meta"><span>결과 <b>6편 · 28.4~38.5초</b></span><span>공개 <b>밥약 11.30 · 정산 12.2 · 꿈 12.4</b></span></div>
+    </div>
+
+    <h3 class="sub"><span class="idx">13.1</span>단편의 형식 정하기</h3>
+    <ul>
+      <li>'외전'이라는 이름을 <b>'단편'</b>으로 바꾸고(11/26) 화면 제목은 '단편  제목', 캡션 첫 줄은 [단편]으로 통일했다. 첫 장면에 노란 POV와 제목을 올리는 새 방식(11장)은 단편에도 그대로 쓴다.</li>
+      <li>단편에는 연재의 "다음 화에 계속"이 없어서, <b>시작 실로폰과 끝 콜투액션</b>(태그를 부르는 한 줄 + 한 단어로 답할 댓글 질문)을 기본으로 넣었다. 실로폰이 나오는 처음 2초는 대사 없이 인물만 움직이게 하고, 첫 POV와 첫 말풍선이 겹치면 편집 도구가 경고한다.</li>
+      <li>편마다 다르던 끝 화면 길이는 2.5초로 통일했다(11/27).</li>
+      <li><b>단편만 1.25배</b>: 단편 '잘 나온 사진'으로 1.16배와 1.25배를 비교해 보니, 대사로 이야기가 진행되는 단편은 더 빠른 쪽이 나았다. 단편만 1.25배로 정하고 이미 만든 다섯 편도 다시 만들었다(11/30).</li>
+      <li>단편은 시간 순서대로 가는 게 원칙이지만, '꿈'은 첫 3초에 뽀뽀 직전 장면을 점점 느려지는 슬로모션으로 먼저 보여 주고 '끼익' 소리와 함께 새벽 자취방으로 돌아가게 바꿨다(12/4). 단편에도 결과 장면을 앞에 둘지는 이 편의 반응을 보고 정한다.</li>
+    </ul>
+
+    <h3 class="sub"><span class="idx">13.2</span>한 주에 여섯 편 — 다시 뽑기 줄이기</h3>
+    <ul>
+      <li><b>생성 전 위험 컷 점검표</b>: 밥약·정산에서 다시 뽑은 6번을 원인별로 묶었다 — 카메라 쪽을 보는 상대, 표정이 펀치라인인 컷, 뒷모습, 다가오는 동작, 붙잡기, 휴대폰 화면. 이후로는 생성 전에 이 항목을 표로 확인하고 대책(끝 표정 사진 지정, 시작 사진부터 완전한 뒷모습 등)을 먼저 정한다.</li>
+      <li><b>이어지는 대화는 한 번에</b>: 같은 구도로 주고받는 대화는 컷마다 따로 뽑지 않고 긴 영상 하나로 뽑아 순서대로 잘라 썼다('잘 나온 사진', '같이 게임하는 이유'). 컷 사이 이음매와 멈춘 사진 컷이 없어졌다.</li>
+      <li><b>남는 장면은 편집으로</b>: 말풍선이 끝난 뒤 입을 한 번 더 움직이거나 멈춰 있는 구간은 다시 뽑지 않고 잘라 낸다. 말풍선 글자가 나오는 시간은 입 모양에 0.1초 단위로 맞췄다. 화면 가장자리에 실제 사람이 생긴 컷은 살짝 확대해 잘라 냈다.</li>
+    </ul>
+
+    <h3 class="sub"><span class="idx">13.3</span>코드로 만드는 화면 늘리기</h3>
+    <ul>
+      <li><b>휴대폰 화면 도구</b>: 대화창·영상 메시지·입금 알림을 코드로 그려 장면 위에 휴대폰으로 띄운다(정산). 릴스 버튼 자리(아래 20%)·나레이션 자막·워터마크 자리를 피하도록 위치를 몇 번 고쳤다.</li>
+      <li><b>게임 화면 도구</b>: PC방 모니터 속 패배·전적·매칭 화면을 실제 게임과 다른 가상 화면으로 그린다(8장 상표 규칙). 대사에서 유저들이 부르는 게임 줄임말은 허용하고 정식 이름·로고·실제 화면은 계속 금지로 규칙을 다듬었다(11/28).</li>
+      <li>편집 도구에 나레이션 한 줄의 자막을 가장 긴 쉼에서 둘로 나누는 기능을 더했고, 팀원(근호)이 제보한 '별 지운 시작 사진' 도구의 한글 경로 오류를 고쳤다.</li>
+    </ul>
+
+    <h3 class="sub"><span class="idx">13.4</span>팀이 쓰면서 드러난 규칙 문제</h3>
+    <ul>
+      <li><b>파일 주인 판단</b>: 커밋 검사가 '마지막에 커밋한 사람'을 주인으로 봐서, 허락받고 대본을 고친 내가 주인이 되고 원래 주인이 자기 대본을 못 고치는 일이 생겼다 → '처음 만든 사람' 기준으로 바꿨다(11/28).</li>
+      <li><b>규칙 파일 줄이기</b>: 규칙이 쌓여 82.8KB가 되자 Codex(64KB까지 읽도록 설정)에서 뒤가 잘릴 수 있었다. 지금 쓰는 규칙만 남겨 60.6KB로 줄이고, 규칙마다의 경위·날짜·사례 원문은 따로 보관해 이유가 애매할 때 AI가 찾아보게 했다. 쓰지 않는 GEMINI.md는 지웠다(12/3).</li>
+      <li><b>단편 모음 카드뉴스</b>: 단편은 편마다 카드뉴스를 만들지 않고 주말에 모아서 올린다. 처음엔 단편마다 '상황 → 반전 반쯤' 2~3장으로 영상을 보러 오게 하려 했는데, 만들어 보니 이야기가 부실했다. 단편마다 기승전결 5장(결말까지)으로 바꾸고, 휴대폰 화면 장면은 영상에 넣은 화면을 그대로 썼다(12/6, 17장).</li>
+    </ul>
+
+    <h3 class="sub"><span class="idx">13.5</span>비용과 시험 기간</h3>
+    <p>
+      단편 6편의 컷 영상에 약 490크레딧을 썼다(11/24 잔액 498.25 → 11/30 8.25, 다시 뽑기 포함). 편당 평균 약 82로 기준(80)을 조금 넘었고,
+      휴대폰 화면이 빛나는 컷을 다시 뽑은 '잘 나온 사진'이 101.5로 가장 많았다('벌레'·'같이 게임하는 이유'는 각 78.75).
+      구독 크레딧은 이월되지 않아, 갱신일(12/7) 전에 남은 크레딧으로 여섯 편을 모두 만들고 자동 갱신을 해지했다.
+      12월 시험 기간에는 구독하지 않고, 끝나면 다시 구독해 이어 간다.
+    </p>
+
+    <h3 class="sub"><span class="idx">13.6</span>지금까지의 결과</h3>
+    <p>
+      공개 1.5시간 조회는 밥약 1,974, 정산 1,867이다. 같은 시간에 시험-1은 5,159, 시험-2는 2,201이었다.
+      초기 조회만으로는 가설을 판단할 수 없어서, 하루·3일 뒤의 건너뛰기 비율·끝까지 남은 비율·릴스 탭 유입·팔로우를 받아 12.4의 질문(단편이면 처음 보는 사람도 끝까지 보는가)에 답한다.
+    </p>
+  </section>
+
+  <!-- ================= 14 정리 ================= -->
   <section class="track" id="closing">
     <div class="track-head">
       <span class="eyebrow chip chip-personal" style="display:inline-flex">마무리</span>
@@ -879,29 +946,29 @@
       "말하는 컷에서만 생긴다"는 원인을 찾았다. 그전까지는 금지 문구만 늘렸다. 반응이 나빴을 때도 편집을 만지기 전에 구성을 의심하고,
       제안을 말로만 하지 않고 직접 뽑아 팀이 보고 고르게 했다.
     </p>
-    <p class="muted">남은 것: 단편만 올리는 한 주(11.30~12.4)의 결과와, 그 결과로 연재 구조를 어떻게 바꾸는지.</p>
+    <p class="muted">남은 것: 단편 한 주의 하루·3일 뒤 지표로 연재와 단편을 어떻게 섞을지 정하는 것, 시험 기간 뒤 다시 구독해 업로드를 잇는 것, 그리고 아직 없는 모르는 사람의 댓글.</p>
   </section>
 
   <section id="sources" style="margin-top:64px;">
     <h3 class="sub"><span class="idx">§</span>팀원 기여 · 자료</h3>
     <table class="cfgtable">
       <tr><th>누구</th><th>한 일</th></tr>
-      <tr><td class="key">임근호 (레드)</td><td>1-1화 대본·장면 이미지, 에피소드 1 기획안, 상황극과 노래를 나누자는 제안과 노래 콘셉트, BGM 시안, 인트로 채널 이름 위치 의견</td></tr>
+      <tr><td class="key">임근호 (레드)</td><td>1-1화 대본·장면 이미지, 단편 「밥약」·「꿈」·「벌레」 대본·장면 이미지·나레이션, 에피소드 1 기획안, 상황극과 노래를 나누자는 제안과 노래 콘셉트, BGM 시안, 인트로 채널 이름 위치 의견</td></tr>
       <tr><td class="key">강성혁 (핑크)</td><td>1-2화, 에피소드 2 「핑크냥이」 대본·장면 이미지·나레이션 전부, 무료 나레이션 TTS 조사와 Chirp 추천, 하이라이트 머그샷 틀</td></tr>
-      <tr><td class="key">조성열 (그레이)</td><td>1-3화, 교수 캐릭터 후보, 나레이션만으로는 상호작용이 부족하다는 문제 제기(말풍선 도입 계기), 11/19부터 회의록</td></tr>
-      <tr><td class="key">김희찬 (그린, 나)</td><td>기획·리드, 캐릭터·구조 설계, 도구 선택, 편집·카드뉴스 자동화, 영상 생성(첫 달~12월), 작업 체계·교육 문서, 회의 안건·진행</td></tr>
+      <tr><td class="key">조성열 (그레이)</td><td>1-3화, 단편 「정산」·「잘 나온 사진」·「같이 게임하는 이유」 대본·장면 이미지·나레이션, 교수 캐릭터 후보, 나레이션만으로는 상호작용이 부족하다는 문제 제기(말풍선 도입 계기), 11/19부터 회의록</td></tr>
+      <tr><td class="key">김희찬 (그린, 나)</td><td>기획·리드, 캐릭터·구조 설계, 도구 선택, 편집·카드뉴스 자동화, 영상 생성(첫 달~12월, 에피소드 2·단편 6편 포함), 작업 체계·교육 문서, 회의 안건·진행</td></tr>
     </table>
     <table class="cfgtable">
       <tr><th>무엇</th><th>어디</th></tr>
       <tr><td class="key">채널</td><td><a href="https://www.instagram.com/bokhak_oppas/" target="_blank" rel="noopener">instagram.com/bokhak_oppas</a></td></tr>
       <tr><td class="key">공개용 코드</td><td><a href="https://github.com/kheechan04/bokhak-oppas-pipeline" target="_blank" rel="noopener">github.com/kheechan04/bokhak-oppas-pipeline</a> — 편집·나레이션·카드뉴스·코드 화면 도구와 캐릭터 없는 샘플 (라이선스 없음, 포트폴리오 공개용)</td></tr>
       <tr><td class="key">작업 저장소</td><td>GitHub (비공개) — 캐릭터·대본·영상, 남의 계정 캡처·팀원 정보·전략 문서가 있어 공개하지 않음</td></tr>
-      <tr><td class="key">수치</td><td>조회·좋아요는 인스타 인사이트(2026.11.18), 크레딧은 Higgsfield 거래 내역, 커밋은 작업 저장소 git 기록(2026.11.22)</td></tr>
+      <tr><td class="key">수치</td><td>조회·좋아요는 인스타 인사이트(2026.11.18), 크레딧은 Higgsfield 거래 내역, 커밋은 작업 저장소 git 기록(2026.12.06)</td></tr>
     </table>
   </section>
 
   <footer>
-    <p>복학생오빠들(AI 상황극 인스타그램 릴스) 프로젝트 개인 기록. 2026-09 구상부터 2026-11 두 번째 에피소드 제작까지 정리했고, 공개 뒤 지표를 계속 추가한다.</p>
+    <p>복학생오빠들(AI 상황극 인스타그램 릴스) 프로젝트 개인 기록. 2026-09 구상부터 2026-12 단편 한 주 실험까지 정리했고, 공개 뒤 지표를 계속 추가한다.</p>
   </footer>
 
 </div>
