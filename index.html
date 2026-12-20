@@ -59,6 +59,7 @@
     padding:24px 28px; box-shadow:var(--shadow); transition:transform .12s, border-color .12s;
   }
   .proj-card:hover{ transform:translateY(-2px); border-color:var(--border-strong); }
+  .proj-card .kind{ display:inline-block; font-family:"Gothic A1",sans-serif; font-size:.72rem; font-weight:700; color:var(--text-dim); border:1px solid var(--border-strong); border-radius:999px; padding:1px 9px; margin-right:8px; vertical-align:1px; }
   .proj-card .year{ font-family:"IBM Plex Mono",monospace; font-size:.78rem; color:var(--text-faint); }
   .proj-card h3{ font-family:"Gothic A1",sans-serif; font-weight:700; font-size:1.25rem; margin:4px 0 6px; color:var(--text); }
   .proj-card p{ color:var(--text-dim); margin:0; font-size:.95rem; }
@@ -83,14 +84,14 @@
 
     <a class="proj-card" href="/ai-shorts-monetization/">
       <span class="arrow">→</span>
-      <span class="year">2026.09 – 12</span>
+      <span class="kind">콘텐츠</span><span class="year">2026.09 – 12</span>
       <h3>복학생오빠들 — AI 상황극 인스타 릴스 (4인 팀, 기획·리드)</h3>
       <p>4인 팀 인스타그램 릴스 채널을 처음 기획하고 이끌며, 일마다 맞는 생성 AI를 골라 엮고 한국어 대본 파일 하나로 편집까지 끝나는 자동화와 팀 작업 체계를 만들었습니다. 12편을 공개하며 지표로 구성을 바꿔 조회를 첫 에피소드 최고의 12배 이상(약 4.9만)으로 늘렸고, 결산과 다음 방향 시험까지 마친 뒤 마무리했습니다.</p>
     </a>
 
     <a class="proj-card" href="/webcam-teach-robot/">
       <span class="arrow">→</span>
-      <span class="year">2026.10</span>
+      <span class="kind">개발</span><span class="year">2026.10</span>
       <h3>웹캠으로 로봇팔 가르치기 — 피지컬 AI 개인 연구 프로젝트</h3>
       <p>웹캠 시범만으로 시뮬레이션 로봇팔(SO-101)을 가르치고, 웹캠의 깊이 오차가 모방 학습에 주는 영향을 잰 프로젝트.
         깊이 오차를 줄자로 재고 시범 270개를 직접 녹화해 학습·비교했습니다. 학습을 2만에서 10만 스텝으로 늘리자 웹캠 손해는 33%p에서 약 17%p로 바뀌었고(에폭을 맞추면 0과 구별되지 않음), 깊이 오차가 원인임을 통제된 비교로 확인했습니다. 유망해 보이던 보정은 미리 계획한 다른 과제에서 재현되지 않아 그대로 보고했습니다.</p>
@@ -98,7 +99,7 @@
 
     <a class="proj-card" href="/sonmat-real-casting/">
       <span class="arrow">→</span>
-      <span class="year">2026.09</span>
+      <span class="kind">개발</span><span class="year">2026.09</span>
       <h3>손맛: 리얼 캐스팅 — 웹캠 낚시 게임</h3>
       <p>빈손으로 던지고·채고·감는 포즈 인식 낚시 게임. 새 동작은 녹화로 인식 가능성부터 확인하고,
         "빠르게 감아도 안 감긴다" 같은 문제를 프레임 수를 줄인 녹화 재생과 끌어내기 시뮬레이션으로 원인을 찾아 고친 기록입니다.</p>
@@ -106,7 +107,7 @@
 
     <a class="proj-card" href="/shadow-mitts/">
       <span class="arrow">→</span>
-      <span class="year">2026.09</span>
+      <span class="kind">개발</span><span class="year">2026.09</span>
       <h3>Shadow Mitts — 웹캠 복싱 미트 게임</h3>
       <p>포즈 인식만으로 펀치 번호를 판정하는 브라우저 게임. "녹화에선 되는데 게임에선 안 된다",
         화면 끊김·잔상 같은 문제를 녹화·게임 기록 데이터로 원인을 찾아 고친 기록입니다.</p>
@@ -114,7 +115,7 @@
 
     <a class="proj-card" href="/jarvischan/">
       <span class="arrow">→</span>
-      <span class="year">2026.09 – 10</span>
+      <span class="kind">개발</span><span class="year">2026.09 – 10</span>
       <h3>Jarvischan — 영화 스타일 음성 비서</h3>
       <p>직접 쓰려고 만들어 Vercel에 무료로 배포한 음성 비서. 웨이크워드 마이크 경합, 무음 판정 4차 재설계, Chrome TTS
         컷오프, 아이폰 무음 대답까지 — 실사용 중 나온 문제를 끝까지 진단하고 고친 기록입니다. 노트북의 앱·화면·전원을
@@ -123,7 +124,7 @@
 
     <a class="proj-card" href="/iaic-2026/">
       <span class="arrow">→</span>
-      <span class="year">2026.07 – 08</span>
+      <span class="kind">대회</span><span class="year">2026.07 – 08</span>
       <h3>2026 인하 인공지능 챌린지 — 로봇팔 월드모델</h3>
       <p>4인 팀 참가. Ctrl-World 파인튜닝(3라운드)과, 팀원이 제안한 latent optical-flow 구조의 학습·검증을 맡았습니다.
         24GB·48GB GPU로 리더보드 점수를 0.4578 → 0.2446까지 개선했습니다.</p>
